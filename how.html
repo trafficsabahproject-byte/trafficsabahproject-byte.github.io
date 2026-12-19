@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works | Sabah Signal</title>
+<meta name="claude:search" content="The How it works page of a traffic signal and streetlight monitoring company website, in English and Bahasa Malaysia. It shows a labelled diagram of the parts, a six-step process from survey to monthly report, the faults detected, an example fault timeline and a FAQ. Dark navy and amber design.">
+<meta name="description" content="How Sabah Signal monitors traffic signals and streetlights in Sabah: the parts, the steps from install to repair, what faults are detected, and common questions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d151e;--panel:#141f2b;--line:#243344;--text:#e9eef3;--muted:#a3b1bf;--amber:#f5a524;--green:#2fbf71;--red:#ef5b5b;--light:#f6f4ef;--ink:#16202a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:17px;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:8px;font-weight:600;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--amber);color:#1a1205}
+.btn-primary:hover{background:#ffb83f}
+.btn-ghost{border:1px solid var(--line);color:var(--text);background:transparent}
+.btn-ghost:hover{border-color:var(--muted)}
+.btn-wa{background:#25d366;color:#06301a}
+.btn-wa:hover{background:#3be07a}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);font-weight:600}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:10;background:rgba(13,21,30,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Space Grotesk";font-weight:700;font-size:20px;white-space:nowrap}
+.lamp{display:flex;flex-direction:column;gap:3px;padding:5px 6px;background:#05090d;border-radius:6px}
+.lamp i{width:8px;height:8px;border-radius:50%;display:block}
+.navlinks{display:flex;gap:24px;align-items:center}
+.navlinks a:not(.btn){text-decoration:none;color:var(--muted);font-size:15px}
+.navlinks a:not(.btn):hover{color:var(--text)}
+.lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang button{background:transparent;color:var(--muted);border:0;min-width:44px;min-height:40px;font:600 14px Inter,sans-serif;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--text);color:var(--bg)}
+@media (max-width:1060px){.navlinks a:not(.btn){display:none}}
+@media (max-width:900px){.navlinks{gap:10px}.navlinks .btn{padding:0 14px}}
+@media (max-width:420px){.logo{font-size:17px}.navlinks .btn{display:none}}
+</style>
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo" aria-label="Sabah Signal home">
+      <span class="lamp" aria-hidden="true"><i style="background:#3a2020"></i><i style="background:var(--amber)"></i><i style="background:#1d3a2a"></i></span>
+      Sabah Signal
+    </a>
+    <nav class="navlinks" aria-label="Main">
+      <a href="how-it-works.html" data-t="navHow" aria-current="page" style="color:var(--text)">How it works</a>
+      <a href="index.html#consult" data-t="navCons">Consultancy</a>
+      <a href="index.html#about" data-t="navAbout">About us</a>
+      <a href="index.html#contact" data-t="navContact">Contact</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="lang-en" aria-pressed="true">EN</button>
+        <button type="button" id="lang-bm" aria-pressed="false">BM</button>
+      </div>
+      <a href="index.html#contact" class="btn btn-primary" data-t="cta">Book a pilot</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<style>
+.phero{padding:88px 0 56px;border-bottom:1px solid var(--line)}
+.phero h1{font-size:clamp(38px,5.4vw,64px);margin:16px 0 20px;letter-spacing:-.02em;max-width:900px}
+.phero p{font-size:19px;color:#c3ced8;max-width:640px;margin:0}
+section{padding:88px 0}
+.light{background:var(--light);color:var(--ink)}
+.sec-head{max-width:700px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(28px,3.6vw,42px);margin:12px 0 12px;letter-spacing:-.01em}
+.sec-head p{margin:0;font-size:18px;color:var(--muted)}
+.light .sec-head p{color:#4c5965}.light .eyebrow{color:#a5650a}
+.diagram{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin-bottom:32px}
+.dlbl text{font:600 19px Inter,sans-serif;fill:#e9eef3}.dlbl .dn{fill:#1a1205;font-weight:700}.dlbl .dsoil{fill:#a3b1bf;font-size:14px}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.hcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}
+.light .hcard{background:#fff;border-color:#e3e0d8}
+.hcard h3{font-size:20px;margin:10px 0 8px}
+.hcard p{margin:0;color:var(--muted);font-size:16px}.light .hcard p{color:#4c5965}
+.num{width:36px;height:36px;border-radius:50%;background:var(--amber);color:#1a1205;font:700 16px "Space Grotesk",sans-serif;display:flex;align-items:center;justify-content:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips li{list-style:none;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:10px 16px;font-size:16px;display:flex;align-items:center;gap:8px}
+.chips li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amber)}
+.chips{padding:0;margin:0}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid #e3e0d8;max-width:760px}
+.tl li{position:relative;padding:0 0 26px 28px}
+.tl li::before{content:"";position:absolute;left:-9px;top:4px;width:15px;height:15px;border-radius:50%;background:#f5a524;border:3px solid var(--light)}
+.tl b{display:block;font-family:"Space Grotesk",sans-serif;font-size:17px}
+.tl span{color:#4c5965}
+.note{font-size:14px;color:#4c5965;margin-top:4px}
+details{border-bottom:1px solid var(--line);padding:18px 0;max-width:820px}
+summary{cursor:pointer;font-weight:600;font-size:18px;min-height:44px;display:flex;align-items:center}
+details p{color:var(--muted);margin:8px 0 0;font-size:16px}
+.pcta{background:var(--amber);color:#1a1205;border-radius:18px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.pcta h2{font-size:clamp(26px,3.4vw,38px);max-width:620px}
+.pcta .btn{background:#1a1205;color:#fff}
+@media (max-width:600px){.pcta{padding:32px 22px}section{padding:64px 0}}
+</style>
+
+<section class="phero">
+  <div class="wrap">
+    <div class="eyebrow" data-t="phEye">How it works</div>
+    <h1 data-t="phH">From a dead lamp to a fixed junction, step by step.</h1>
+    <p data-t="phP">Here is exactly what happens when you add Sabah Signal to a junction or a street of lights, and what each part does.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-t="paEye">The parts</div>
+      <h2 data-t="paH">Five parts, most of them already on your road.</h2>
+      <p data-t="paP">We add one small unit and the alerts. Everything else is the equipment you already own.</p>
+    </div>
+    <svg class="diagram" viewBox="0 0 1100 440" role="img" aria-label="Diagram of a junction: a magnetic loop under the road, a cable to the roadside cabinet holding the signal controller and the Sabah Signal sensor, the traffic light, and a mobile link to the crew's phone and dashboard.">
+  <rect x="0" y="0" width="1100" height="440" fill="#0f1923"/>
+  <rect x="0" y="250" width="1100" height="190" fill="#16110d"/>
+  <rect x="0" y="210" width="1100" height="40" fill="#1d2731"/>
+  <line x1="0" y1="230" x2="1100" y2="230" stroke="#f5a524" stroke-width="3" stroke-dasharray="30 22" opacity=".6"/>
+  <rect x="0" y="248" width="1100" height="4" fill="#3a2d20"/>
+  <rect x="150" y="262" width="210" height="16" rx="4" fill="none" stroke="#ffd166" stroke-width="4"/>
+  <rect x="165" y="266" width="180" height="8" rx="3" fill="none" stroke="#f5a524" stroke-width="2"/>
+  <path d="M150 230 q105 -90 210 0" fill="none" stroke="#f5a524" stroke-width="2" opacity=".6"/>
+  <path d="M175 230 q80 -60 160 0" fill="none" stroke="#f5a524" stroke-width="2" opacity=".45"/>
+  <g transform="translate(180,172)"><path d="M0 36 L5 20 L40 14 L58 0 L112 0 L132 16 L150 20 L152 36 Z" fill="#ef5b5b"/><path d="M62 4 L106 4 L122 16 L46 16 Z" fill="#0d151e"/><circle cx="34" cy="38" r="11" fill="#05080b" stroke="#6b7c8c" stroke-width="3"/><circle cx="120" cy="38" r="11" fill="#05080b" stroke="#6b7c8c" stroke-width="3"/></g>
+  <path d="M255 278 V360 H640 V190" fill="none" stroke="#5d7a96" stroke-width="6"/>
+  <rect x="610" y="96" width="120" height="114" rx="6" fill="#1d2a37" stroke="#5b7590" stroke-width="2"/>
+  <rect x="624" y="112" width="92" height="34" rx="4" fill="#2a3a4a"/>
+  <rect x="624" y="156" width="92" height="38" rx="4" fill="#f5a524"/>
+  <circle cx="700" cy="175" r="5" fill="#0d151e"/>
+  <line x1="720" y1="96" x2="720" y2="56" stroke="#a3b1bf" stroke-width="3"/><circle cx="720" cy="52" r="4" fill="#a3b1bf"/>
+  <path d="M734 44 q10 10 0 20 M746 36 q18 18 0 36 M758 28 q26 26 0 52" fill="none" stroke="#ffd166" stroke-width="3"/>
+  <rect x="470" y="70" width="10" height="140" fill="#2a3a4a"/>
+  <rect x="448" y="24" width="54" height="128" rx="10" fill="#070b0f" stroke="#3a4f63" stroke-width="2"/>
+  <circle cx="475" cy="52" r="15" fill="#ff4d4d"/><circle cx="475" cy="88" r="15" fill="#3a2a0a"/><circle cx="475" cy="124" r="15" fill="#0f2a1a"/>
+  <rect x="880" y="40" width="70" height="120" rx="12" fill="#e9eef3"/><rect x="887" y="54" width="56" height="88" rx="4" fill="#0d151e"/>
+  <rect x="893" y="64" width="44" height="22" rx="4" fill="#ef5b5b"/><rect x="893" y="92" width="44" height="6" rx="2" fill="#a3b1bf"/><rect x="893" y="104" width="32" height="6" rx="2" fill="#a3b1bf"/>
+  <rect x="970" y="60" width="110" height="80" rx="6" fill="#1d2a37" stroke="#5b7590" stroke-width="2"/><polyline points="982,124 1004,100 1024,112 1046,84 1068,96" fill="none" stroke="#6fe0a3" stroke-width="3"/>
+  <g class="dlbl">
+    <circle cx="255" cy="310" r="14" fill="#f5a524"/><text x="255" y="315" text-anchor="middle" class="dn">1</text><text x="275" y="315" data-t="dg1">Magnetic loop</text>
+    <circle cx="590" cy="128" r="14" fill="#f5a524"/><text x="590" y="133" text-anchor="middle" class="dn">2</text><text x="580" y="80" text-anchor="end" data-t="dg2">Controller</text>
+    <circle cx="590" cy="175" r="14" fill="#f5a524"/><text x="590" y="180" text-anchor="middle" class="dn">3</text><text x="580" y="215" text-anchor="end" data-t="dg3">Our sensor</text>
+    <circle cx="770" cy="110" r="14" fill="#f5a524"/><text x="770" y="115" text-anchor="middle" class="dn">4</text><text x="790" y="190" data-t="dg4">Mobile link</text>
+    <circle cx="975" cy="180" r="14" fill="#f5a524"/><text x="975" y="185" text-anchor="middle" class="dn">5</text><text x="1080" y="215" text-anchor="end" data-t="dg5">Crew phone and dashboard</text>
+    <text x="20" y="420" class="dsoil" data-t="dgSoil">Under the road</text>
+  </g>
+</svg>
+    <div class="hgrid">
+      <div class="hcard"><div class="num">1</div><h3 data-t="pt1h">Magnetic loop</h3><p data-t="pt1p">A coil of wire set into a thin cut in the road. When a car stops over it, the car's metal changes the loop's magnetic field and the junction knows someone is waiting. We watch that loops keep working, because a dead loop leaves drivers waiting a full cycle for nothing.</p></div><div class="hcard"><div class="num">2</div><h3 data-t="pt2h">Signal controller</h3><p data-t="pt2p">The existing brain of the junction, inside the roadside cabinet. It decides when each light changes. We do not replace it, and we work with any brand.</p></div><div class="hcard"><div class="num">3</div><h3 data-t="pt3h">Sabah Signal sensor</h3><p data-t="pt3p">A small unit we fit inside the same cabinet. It checks every lamp, the mains power, the backup supply, the loops and the cabinet door, around the clock.</p></div><div class="hcard"><div class="num">4</div><h3 data-t="pt4h">Mobile data link</h3><p data-t="pt4p">The sensor sends its status over the mobile network. No new cables need to be laid to the junction.</p></div><div class="hcard"><div class="num">5</div><h3 data-t="pt5h">Alerts and dashboard</h3><p data-t="pt5p">Your crew gets the fault, the junction and the exact lamp on their phone and email. Managers see every site on one map, with a monthly report.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-t="stEye">Step by step</div>
+      <h2 data-t="stH">What happens from day one.</h2>
+    </div>
+    <div class="hgrid">
+      <div class="hcard"><div class="num">1</div><h3 data-t="st1h">Site survey</h3><p data-t="st1p">We visit your junctions or streets, note the controller brands and cabinet layouts, and agree which sites go into the pilot.</p></div><div class="hcard"><div class="num">2</div><h3 data-t="st2h">Install</h3><p data-t="st2p">We fit the sensor inside the existing cabinet in a short, planned visit with your maintenance contractor. Your lights keep their normal settings.</p></div><div class="hcard"><div class="num">3</div><h3 data-t="st3h">Monitor around the clock</h3><p data-t="st3p">The sensor checks lamps, power, loops and the cabinet day and night, every day of the year.</p></div><div class="hcard"><div class="num">4</div><h3 data-t="st4h">Alert the crew</h3><p data-t="st4p">The moment something fails, the right people get an alert saying what broke and exactly where.</p></div><div class="hcard"><div class="num">5</div><h3 data-t="st5h">Repair with proof</h3><p data-t="st5p">The crew drives straight to the fault, fixes it and logs the repair with a time stamp and photo. The sensor confirms the lamp is back on.</p></div><div class="hcard"><div class="num">6</div><h3 data-t="st6h">Monthly report</h3><p data-t="st6p">Each month you get uptime per site, how fast faults were fixed and which equipment keeps failing, so you can plan upgrades.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-t="dEye">What we detect</div>
+      <h2 data-t="dH">The faults that matter, caught as they happen.</h2>
+    </div>
+    <ul class="chips">
+      <li data-t="d1">Red, amber or green lamp out</li><li data-t="d2">Pedestrian signal out</li><li data-t="d3">Lights stuck or flashing</li><li data-t="d4">Controller fault</li><li data-t="d5">Mains power lost, running on backup</li><li data-t="d6">Cabinet door left open</li><li data-t="d7">Faulty vehicle loop</li><li data-t="d8">Streetlight out or circuit failed</li><li data-t="d9">Streetlights on during the day</li>
+    </ul>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-t="eEye">An example</div>
+      <h2 data-t="eH">One fault, start to finish.</h2>
+      <p class="note" data-t="eNote">Illustration only. Times are an example, not results from a real site.</p>
+    </div>
+    <ol class="tl">
+      <li><b data-t="e1t">9:04 pm</b><span data-t="e1">Red lamp fails on the north arm of a junction.</span></li><li><b data-t="e2t">9:04 pm</b><span data-t="e2">Sensor spots it and the crew gets an alert with the junction and lamp.</span></li><li><b data-t="e3t">9:40 pm</b><span data-t="e3">Crew arrives with the right replacement part.</span></li><li><b data-t="e4t">10:05 pm</b><span data-t="e4">Lamp replaced. Sensor confirms it is back on and the repair is logged with a photo.</span></li><li><b data-t="e5t">Month end</b><span data-t="e5">The report shows the fault, the 61 minutes of downtime and the response time.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-t="fqEye">Questions</div>
+      <h2 data-t="fqH">Common questions from road owners and contractors.</h2>
+    </div>
+    <details><summary data-t="q1q">Do you replace our traffic lights or controllers?</summary><p data-t="q1a">No. We add monitoring to the equipment you already have. Your lights and controller settings stay as they are.</p></details><details><summary data-t="q2q">Does it work with our controller brand?</summary><p data-t="q2a">We are built to be vendor neutral. During the site survey we check each cabinet and confirm before anything is installed.</p></details><details><summary data-t="q3q">Who fixes the faults?</summary><p data-t="q3a">Your own maintenance team or contractor. We tell them what failed and where, and keep the record of the repair.</p></details><details><summary data-t="q4q">How do we pay?</summary><p data-t="q4a">A monthly subscription per site that covers the sensor, the monitoring and the reports. No large upfront purchase.</p></details><details><summary data-t="q5q">Can we try it first?</summary><p data-t="q5a">Yes. We start with a pilot on a few junctions for a fixed period, so you can see the faults we catch before deciding.</p></details>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="pcta">
+      <h2 data-t="pcH">Ready to see it on your own junctions?</h2>
+      <a class="btn" href="index.html#contact" data-t="cta">Book a pilot</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:48px 0;color:var(--muted);font-size:15px}
+.foot{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.foot a{color:var(--text);overflow-wrap:anywhere;text-decoration:none}.foot a:hover{color:var(--amber)}
+.fcol{display:flex;flex-direction:column;gap:8px}.fcol b{color:var(--text);font-size:14px}
+.fbase{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.wa-float{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.35);z-index:20}
+.wa-float[hidden],.wa-link[hidden]{display:none}
+</style>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="logo" style="margin-bottom:10px"><span class="lamp" aria-hidden="true"><i style="background:#3a2020"></i><i style="background:var(--amber)"></i><i style="background:#1d3a2a"></i></span>Sabah Signal</div>
+      <span data-t="fTag">Signal monitoring and infrastructure consultancy</span><br>Kota Kinabalu, Sabah, Malaysia
+    </div>
+    <nav class="fcol" aria-label="Footer">
+      <b data-t="fCompany2">Company</b>
+      <a href="how-it-works.html" data-t="navHow">How it works</a>
+      <a href="index.html#consult" data-t="navCons">Consultancy</a>
+      <a href="index.html#about" data-t="navAbout">About us</a>
+    </nav>
+    <div class="fcol">
+      <b data-t="navContact">Contact</b>
+      <a href="mailto:traffic.sabah.project@gmail.com">traffic.sabah.project@gmail.com</a>
+      <a href="index.html#contact" data-t="fEnq">Send an enquiry</a>
+    </div>
+  </div>
+  <div class="wrap fbase">© 2026 Sabah Signal. <span data-t="rights">All rights reserved.</span></div>
+</footer>
+<script>
+{
+  const BM = {
+"dg1": "Gelung magnet",
+"dg2": "Pengawal",
+"dg3": "Sensor kami",
+"dg4": "Sambungan mudah alih",
+"dg5": "Telefon pasukan dan papan pemuka",
+"dgSoil": "Di bawah jalan",
+"phEye": "Cara ia berfungsi",
+"phH": "Daripada lampu rosak kepada persimpangan yang dibaiki, langkah demi langkah.",
+"phP": "Inilah apa yang berlaku apabila anda menambah Sabah Signal pada persimpangan atau deretan lampu jalan, dan fungsi setiap bahagian.",
+"paEye": "Bahagian-bahagian",
+"paH": "Lima bahagian, kebanyakannya sudah ada di jalan anda.",
+"paP": "Kami hanya menambah satu unit kecil dan sistem amaran. Selebihnya ialah peralatan yang anda sudah miliki.",
+"pt1h": "Gelung magnet",
+"pt1p": "Gegelung wayar yang ditanam dalam alur nipis di permukaan jalan. Apabila kereta berhenti di atasnya, logam kereta mengubah medan magnet gelung dan persimpangan tahu ada kenderaan menunggu. Kami memastikan gelung terus berfungsi, kerana gelung yang rosak membuatkan pemandu menunggu satu kitaran penuh tanpa sebab.",
+"pt2h": "Pengawal isyarat",
+"pt2p": "Otak persimpangan sedia ada, di dalam kabinet tepi jalan. Ia menentukan bila setiap lampu bertukar. Kami tidak menggantikannya, dan kami boleh bekerja dengan apa-apa jenama.",
+"pt3h": "Sensor Sabah Signal",
+"pt3p": "Unit kecil yang kami pasang di dalam kabinet yang sama. Ia memeriksa setiap lampu, bekalan elektrik utama, bekalan sandaran, gelung dan pintu kabinet, sepanjang masa.",
+"pt4h": "Sambungan data mudah alih",
+"pt4p": "Sensor menghantar status melalui rangkaian mudah alih. Tiada kabel baharu perlu dipasang ke persimpangan.",
+"pt5h": "Amaran dan papan pemuka",
+"pt5p": "Pasukan anda menerima jenis kerosakan, lokasi persimpangan dan lampu yang tepat melalui telefon dan e-mel. Pengurus melihat semua lokasi pada satu peta, berserta laporan bulanan.",
+"stEye": "Langkah demi langkah",
+"stH": "Apa yang berlaku dari hari pertama.",
+"st1h": "Tinjauan tapak",
+"st1p": "Kami melawat persimpangan atau jalan anda, merekod jenama pengawal dan susun atur kabinet, dan bersetuju lokasi mana yang dimasukkan ke dalam projek rintis.",
+"st2h": "Pemasangan",
+"st2p": "Kami memasang sensor di dalam kabinet sedia ada dalam lawatan singkat yang dirancang bersama kontraktor penyelenggaraan anda. Lampu anda kekal dengan tetapan biasa.",
+"st3h": "Pemantauan sepanjang masa",
+"st3p": "Sensor memeriksa lampu, bekalan elektrik, gelung dan kabinet siang dan malam, setiap hari sepanjang tahun.",
+"st4h": "Maklumkan pasukan",
+"st4p": "Sebaik sahaja sesuatu rosak, orang yang betul menerima amaran tentang apa yang rosak dan di mana lokasinya.",
+"st5h": "Baiki dengan bukti",
+"st5p": "Pasukan terus ke lokasi kerosakan, membaikinya dan merekod pembaikan dengan cap masa dan foto. Sensor mengesahkan lampu kembali menyala.",
+"st6h": "Laporan bulanan",
+"st6p": "Setiap bulan anda menerima tempoh operasi bagi setiap lokasi, kepantasan kerosakan dibaiki dan peralatan yang kerap rosak, supaya anda boleh merancang naik taraf.",
+"dEye": "Apa yang kami kesan",
+"dH": "Kerosakan yang penting, dikesan sebaik ia berlaku.",
+"eEye": "Satu contoh",
+"eH": "Satu kerosakan, dari mula hingga akhir.",
+"eNote": "Ilustrasi sahaja. Masa ialah contoh, bukan hasil dari tapak sebenar.",
+"fqEye": "Soalan lazim",
+"fqH": "Soalan lazim daripada pemilik jalan dan kontraktor.",
+"pcH": "Bersedia untuk melihatnya di persimpangan anda sendiri?",
+"d1": "Lampu merah, kuning atau hijau padam",
+"d2": "Isyarat pejalan kaki padam",
+"d3": "Lampu tersekat atau berkelip",
+"d4": "Kerosakan pengawal",
+"d5": "Bekalan utama terputus, guna kuasa sandaran",
+"d6": "Pintu kabinet dibiarkan terbuka",
+"d7": "Gelung kenderaan rosak",
+"d8": "Lampu jalan padam atau litar rosak",
+"d9": "Lampu jalan menyala pada waktu siang",
+"e1": "Lampu merah rosak di arah utara sebuah persimpangan.",
+"e1t": "9:04 malam",
+"e2": "Sensor mengesannya dan pasukan menerima amaran dengan lokasi persimpangan dan lampu.",
+"e2t": "9:04 malam",
+"e3": "Pasukan tiba dengan alat ganti yang betul.",
+"e3t": "9:40 malam",
+"e4": "Lampu diganti. Sensor mengesahkan ia kembali menyala dan pembaikan direkodkan dengan foto.",
+"e4t": "10:05 malam",
+"e5": "Laporan menunjukkan kerosakan, 61 minit tempoh henti dan masa tindak balas.",
+"e5t": "Hujung bulan",
+"q1q": "Adakah anda menggantikan lampu isyarat atau pengawal kami?",
+"q1a": "Tidak. Kami menambah pemantauan pada peralatan sedia ada. Lampu dan tetapan pengawal anda kekal seperti biasa.",
+"q2q": "Adakah ia serasi dengan jenama pengawal kami?",
+"q2a": "Kami dibina untuk tidak terikat dengan mana-mana jenama. Semasa tinjauan tapak, kami memeriksa setiap kabinet dan mengesahkannya sebelum apa-apa dipasang.",
+"q3q": "Siapa yang membaiki kerosakan?",
+"q3a": "Pasukan penyelenggaraan atau kontraktor anda sendiri. Kami memberitahu mereka apa yang rosak dan di mana, dan menyimpan rekod pembaikan.",
+"q4q": "Bagaimana cara pembayaran?",
+"q4a": "Langganan bulanan bagi setiap lokasi yang merangkumi sensor, pemantauan dan laporan. Tiada pembelian besar di awal.",
+"q5q": "Bolehkah kami mencubanya dahulu?",
+"q5a": "Boleh. Kami mulakan dengan projek rintis di beberapa persimpangan untuk tempoh tetap, supaya anda boleh lihat kerosakan yang kami kesan sebelum membuat keputusan.",
+"navHow": "Cara ia berfungsi",
+"navCons": "Konsultansi",
+"navAbout": "Tentang kami",
+"navContact": "Hubungi",
+"cta": "Tempah projek rintis",
+"fTag": "Pemantauan isyarat dan konsultansi infrastruktur",
+"fCompany2": "Syarikat",
+"fEnq": "Hantar pertanyaan",
+"rights": "Hak cipta terpelihara."
+};
+  const els = [...document.querySelectorAll('[data-t]')];
+  const EN = new Map(els.map(e => [e, e.textContent]));
+  function setLang(l) {
+    document.documentElement.lang = l === 'bm' ? 'ms' : 'en';
+    els.forEach(e => { const v = l === 'bm' ? BM[e.dataset.t] : EN.get(e); if (v != null) e.textContent = v; });
+    document.getElementById('lang-en').setAttribute('aria-pressed', l === 'en');
+    document.getElementById('lang-bm').setAttribute('aria-pressed', l === 'bm');
+    try { localStorage.setItem('ss-lang', l); } catch (e) {}
+  }
+  document.getElementById('lang-en').addEventListener('click', () => setLang('en'));
+  document.getElementById('lang-bm').addEventListener('click', () => setLang('bm'));
+  let saved = 'en'; try { saved = localStorage.getItem('ss-lang') || 'en'; } catch (e) {}
+  setLang(saved === 'bm' ? 'bm' : 'en');
+}
+</script>
+</body>
+</html>
