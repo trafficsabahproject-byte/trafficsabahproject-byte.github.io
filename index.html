@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabah Signal | Traffic signal and streetlight monitoring</title>
+<meta name="claude:search" content="A one-page company website for a traffic signal and streetlight fault monitoring and Sabah infrastructure consultancy business, in English and Bahasa Malaysia. Visitors read how retrofit sensors detect faults and alert repair crews, then send an enquiry through a form, email or WhatsApp. Dark navy design with amber accents and a sample status panel. Also a landing page or homepage.">
+<meta name="description" content="Sabah Signal fits sensors to existing traffic lights and streetlights so faults are found and fixed before road users report them. Based in Kota Kinabalu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d151e;--panel:#141f2b;--line:#243344;--text:#e9eef3;--muted:#a3b1bf;--amber:#f5a524;--green:#2fbf71;--red:#ef5b5b;--light:#f6f4ef;--ink:#16202a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:17px;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:8px;font-weight:600;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--amber);color:#1a1205}
+.btn-primary:hover{background:#ffb83f}
+.btn-ghost{border:1px solid var(--line);color:var(--text);background:transparent}
+.btn-ghost:hover{border-color:var(--muted)}
+.btn-wa{background:#25d366;color:#06301a}
+.btn-wa:hover{background:#3be07a}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);font-weight:600}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:rgba(13,21,30,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Space Grotesk";font-weight:700;font-size:20px;white-space:nowrap}
+.lamp{display:flex;flex-direction:column;gap:3px;padding:5px 6px;background:#05090d;border-radius:6px}
+.lamp i{width:8px;height:8px;border-radius:50%;display:block}
+.navlinks{display:flex;gap:24px;align-items:center}
+.navlinks a:not(.btn){text-decoration:none;color:var(--muted);font-size:15px}
+.navlinks a:not(.btn):hover{color:var(--text)}
+.lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang button{background:transparent;color:var(--muted);border:0;min-width:44px;min-height:40px;font:600 14px Inter,sans-serif;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--text);color:var(--bg)}
+@media (max-width:1060px){.navlinks a:not(.btn){display:none}}
+@media (max-width:900px){.navlinks{gap:10px}.navlinks .btn{padding:0 14px}}
+@media (max-width:420px){.logo{font-size:17px}.navlinks .btn{display:none}}
+</style>
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo" aria-label="Sabah Signal home">
+      <span class="lamp" aria-hidden="true"><i style="background:#3a2020"></i><i style="background:var(--amber)"></i><i style="background:#1d3a2a"></i></span>
+      Sabah Signal
+    </a>
+    <nav class="navlinks" aria-label="Main">
+      <a href="how-it-works.html" data-t="navHow">How it works</a>
+      <a href="#consult" data-t="navCons">Consultancy</a>
+      <a href="#about" data-t="navAbout">About us</a>
+      <a href="#contact" data-t="navContact">Contact</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="lang-en" aria-pressed="true">EN</button>
+        <button type="button" id="lang-bm" aria-pressed="false">BM</button>
+      </div>
+      <a href="#contact" class="btn btn-primary" data-t="cta">Book a pilot</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<style>
+.hero{position:relative;overflow:hidden;background:#0b1219;min-height:min(92vh,880px);display:flex;align-items:center;padding:72px 0}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(11,18,25,.96) 0%,rgba(11,18,25,.86) 34%,rgba(11,18,25,0) 62%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero-copy{max-width:600px}
+.hero h1{font-size:clamp(40px,6vw,72px);margin:18px 0 22px;letter-spacing:-.02em}
+.hero h1 span{color:var(--amber)}
+.lead{font-size:19px;color:#c3ced8;max-width:540px;margin:0 0 32px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.stage{position:absolute;inset:0;z-index:0;user-select:none;-webkit-user-select:none}
+.stage canvas{display:block;width:100%;height:100%}
+.tag3d{position:absolute;left:0;top:0;transform:translate(-50%,-100%);font:600 12px Inter,sans-serif;color:#e9eef3;background:rgba(11,18,25,.82);border:1px solid rgba(245,165,36,.6);padding:4px 9px;border-radius:6px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .3s}
+.tag3d.on{opacity:1}
+.tag3d.speed{border-color:#ffd166;color:#ffe6a8}
+.hud{position:absolute;right:24px;top:24px;z-index:3;width:260px;background:rgba(11,18,25,.88);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:14px;pointer-events:none}
+.hud-t{font-weight:600;color:var(--amber);margin-bottom:8px;font-size:13px}
+.hud dl{margin:0;display:grid;gap:4px}
+.hud dl div{display:flex;justify-content:space-between;gap:12px}
+.hud dt{color:var(--muted)}.hud dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.hud dd.hot{color:#ffd166}.sig-r{color:#ff8a8a}.sig-a{color:#ffc565}.sig-g{color:#6fe0a3}
+.vfocus{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--amber);background:rgba(11,18,25,.85);color:var(--amber);font:600 14px Inter,sans-serif;cursor:pointer}
+.vfocus:hover{background:var(--amber);color:#1a1205}
+@media (max-width:900px){.hud .opt{display:none}.hud{left:12px;right:auto;top:12px;width:190px;font-size:12px;padding:10px 12px}.hud-t{font-size:12px}}
+.stage canvas{touch-action:pan-y;cursor:grab}.stage canvas.grabbing{cursor:grabbing}
+.vctl{position:absolute;right:24px;bottom:24px;z-index:3;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.vhint{font-size:13px;color:#c3ced8;background:rgba(11,18,25,.75);padding:4px 10px;border-radius:6px}
+.vbtns{display:flex;gap:6px}
+.vbtns button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:rgba(11,18,25,.85);color:var(--text);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.vbtns button:hover{border-color:var(--amber);color:var(--amber)}
+@media (max-width:900px){.vctl{right:12px;bottom:12px}.vhint{display:none}}
+@media (max-width:900px){
+  .hero{display:block;min-height:0;padding:48px 0 0}
+  .hero::before{display:none}
+  .stage{position:relative;height:540px;margin-top:32px}
+}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="eyebrow" data-t="heroEye">Signal and streetlight monitoring · Kota Kinabalu</div>
+      <h1 data-t="heroH" data-html>Know it's broken <span>before they do.</span></h1>
+      <p class="lead" data-t="heroP">We fit small sensors to the traffic lights and streetlights already on your roads. When a lamp fails or a junction loses power, your crew gets an alert with the exact location, and every repair is logged with proof.</p>
+      <div class="ctas">
+        <a href="#contact" class="btn btn-primary" data-t="cta">Book a pilot</a>
+        <a href="how-it-works.html" class="btn btn-ghost" data-t="seeHow">See how it works</a>
+      </div>
+    </div>
+  </div>
+  <div class="stage" id="stage" role="img" aria-label="Animated 3D city junction: traffic lights change, cars stop and go, and an x-ray view under the road shows vehicle loops and cables feeding a Sabah Signal sensor that sends status to the repair crew.">
+    <div class="tag3d" id="tag-loop" data-t="sLoop">Magnetic loop (under road)</div>
+    <div class="tag3d" id="tag-field" data-t="sField">Magnetic field</div>
+    <div class="tag3d speed" id="tag-speed"></div>
+    <div class="hud">
+      <div class="hud-t" data-t="hudTitle">Loop detector · front lane</div>
+      <dl>
+        <div><dt data-t="hLoop">Loop</dt><dd id="h-loop">Clear</dd></div>
+        <div><dt data-t="hSpeed">Speed</dt><dd id="h-speed">-</dd></div>
+        <div><dt data-t="hStatus">Vehicle</dt><dd id="h-status">-</dd></div>
+        <div class="opt"><dt data-t="hWait">Wait time</dt><dd id="h-wait">-</dd></div>
+        <div class="opt"><dt data-t="hCount">Cars counted</dt><dd id="h-count">0</dd></div>
+        <div><dt data-t="hSignal">Signal</dt><dd id="h-signal">-</dd></div>
+      </dl>
+    </div>
+    <div class="tag3d" id="tag-sensor" data-t="sSensor">Sabah Signal sensor</div>
+    <div class="tag3d" id="tag-alert" data-t="sAlert">Status sent to crew</div>
+    <div class="vctl">
+      <span class="vhint" data-t="vHint">Drag to turn · + − to zoom</span>
+      <button type="button" class="vfocus" id="v-focus" data-t="vFocus">Underground view</button>
+      <div class="vbtns">
+        <button type="button" id="v-left" aria-label="Turn view left"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button type="button" id="v-right" aria-label="Turn view right"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+        <button type="button" id="v-in" aria-label="Zoom in"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        <button type="button" id="v-out" aria-label="Zoom out"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+        <button type="button" id="v-reset" aria-label="Reset view"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<style>
+section{padding:96px 0}
+.light{background:var(--light);color:var(--ink)}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head h2{font-size:clamp(30px,4vw,46px);margin:12px 0 14px;letter-spacing:-.01em}
+.sec-head p{margin:0;font-size:18px;color:var(--muted)}
+.light .sec-head p{color:#4c5965}
+.light .eyebrow{color:#a5650a}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+@media (max-width:980px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.grid3,.grid4{grid-template-columns:1fr}section{padding:64px 0}}
+.card{background:#fff;border:1px solid #e3e0d8;border-radius:12px;padding:28px}
+.card h3,.dark-card h3{font-size:21px;margin:14px 0 8px}
+.card p{margin:0;color:#4c5965;font-size:16px}
+.icon{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:#fdf0d8;color:#a5650a}
+.dark-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:28px}
+.dark-card p{margin:0;color:var(--muted);font-size:16px}
+.step{font-family:"Space Grotesk";font-size:15px;font-weight:700;color:var(--amber)}
+</style>
+<section class="light">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-t="pEye">The problem</div>
+      <h2 data-t="pH">Most faults are still found by complaint.</h2>
+      <p data-t="pP">A dead signal or dark street is often noticed by drivers first. By then it is a safety risk, a traffic jam and a phone call to the council.</p>
+    </div>
+    <div class="grid3">
+      <div class="card"><div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></div><h3 data-t="p1h">Found late</h3><p data-t="p1p">Faults wait until someone reports them, sometimes days later.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3 data-t="p2h">Crews search blind</h3><p data-t="p2p">Teams patrol to find what is broken instead of driving straight to it.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div><h3 data-t="p3h">No proof of repair</h3><p data-t="p3p">Paper job sheets make it hard to show when a fault was really fixed.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-t="navHow">How it works</div>
+      <h2 data-t="hH">Retrofit. Detect. Alert. Prove.</h2>
+      <p data-t="hP">No new traffic lights and no controller replacement. We add monitoring to what you already have.</p>
+      <p style="margin-top:16px"><a href="how-it-works.html" style="color:var(--amber);font-weight:600" data-t="hMore">See the full step by step</a></p>
+    </div>
+    <div class="grid4">
+      <div class="dark-card"><div class="step">01</div><h3 data-t="h1h">Retrofit</h3><p data-t="h1p">A compact sensor unit is installed in the existing signal cabinet or lamp circuit. Works across controller brands.</p></div>
+      <div class="dark-card"><div class="step">02</div><h3 data-t="h2h">Detect</h3><p data-t="h2p">It checks lamps, power and cabinet status around the clock and spots faults the moment they happen.</p></div>
+      <div class="dark-card"><div class="step">03</div><h3 data-t="h3h">Alert</h3><p data-t="h3p">Your maintenance team gets the fault type and exact location on their phone and email.</p></div>
+      <div class="dark-card"><div class="step">04</div><h3 data-t="h4h">Prove</h3><p data-t="h4p">Every fix is time stamped and logged, with a monthly report on uptime and response times.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+@media (max-width:860px){.split{grid-template-columns:1fr;gap:32px}}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:flex;gap:14px;padding:18px 0;border-top:1px solid #e3e0d8}
+.list li:last-child{border-bottom:1px solid #e3e0d8}
+.list b{display:block;font-size:18px}
+.list span{color:#4c5965;font-size:16px}
+.check{flex:none;margin-top:3px;color:#1f8f53}
+</style>
+<section id="monitor" class="light">
+  <div class="wrap split">
+    <div class="sec-head" style="margin-bottom:0">
+      <div class="eyebrow" data-t="navMon">What we monitor</div>
+      <h2 data-t="mH">One view of every signal and streetlight.</h2>
+      <p data-t="mP">Start with a handful of junctions and grow street by street. One monthly subscription covers the sensors, monitoring and reports.</p>
+    </div>
+    <ul class="list">
+      <li><svg class="check" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b data-t="m1h">Traffic signal junctions</b><span data-t="m1p">Lamp failures, stuck or flashing phases, controller faults.</span></div></li>
+      <li><svg class="check" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b data-t="m2h">Streetlights</b><span data-t="m2p">Dark lamps and failed circuits along a road.</span></div></li>
+      <li><svg class="check" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b data-t="m3h">Pedestrian crossings</b><span data-t="m3p">Crossing signals and push buttons that stop working.</span></div></li>
+      <li><svg class="check" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b data-t="m4h">Cabinet power and access</b><span data-t="m4p">Mains power loss and cabinet doors left open.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+
+
+<section id="who">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-t="navWho">Who it's for</div>
+      <h2 data-t="oH">For the people who keep the lights working.</h2>
+    </div>
+    <div class="grid4">
+      <div class="dark-card"><h3 data-t="o1h">Maintenance contractors</h3><p data-t="o1p">Licensed road and electrical contractors who want faster response and cleaner reporting.</p></div>
+      <div class="dark-card"><h3 data-t="o2h">Smart city integrators</h3><p data-t="o2p">Partners adding fault monitoring to a wider traffic or city platform.</p></div>
+      <div class="dark-card"><h3 data-t="o3h">Private sites</h3><p data-t="o3p">Malls, industrial parks, campuses and hospitals with their own signals and lighting.</p></div>
+      <div class="dark-card"><h3 data-t="o4h">Property managers</h3><p data-t="o4p">Estates and townships responsible for internal roads and streetlights.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+@media (max-width:900px){.contact{grid-template-columns:1fr;gap:32px}}
+.contact h2{font-size:clamp(30px,4vw,46px);margin:12px 0 14px}
+.contact .intro p{color:var(--muted);font-size:18px;margin:0 0 24px}
+.direct{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.cinfo{display:grid;gap:14px;margin:0 0 24px;padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.cinfo div{display:flex;flex-direction:column;gap:2px}
+.cinfo b{font-size:13px;color:var(--muted);font-weight:600}
+.cinfo span{font-size:17px}
+.direct a.mail{font-size:17px;font-weight:600;color:var(--amber);text-decoration:none;overflow-wrap:anywhere}
+form{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media (max-width:600px){form{grid-template-columns:1fr;padding:20px}}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+label{font-size:14px;font-weight:600}
+label small{font-weight:400;color:var(--muted)}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--text);background:#0d151e;border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--amber);outline:none}
+.hp{position:absolute;left:-9999px}
+.status{grid-column:1/-1;margin:0;font-size:15px;min-height:1em}
+.status.good{color:#6fe0a3}.status.err{color:#ff9696}
+form .btn{grid-column:1/-1;justify-self:start}
+</style>
+<style>
+#contact{border-top:1px solid var(--line)}
+.light .icon2{background:#fdf0d8;color:#a5650a}
+.icon2{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:rgba(245,165,36,.14);color:var(--amber)}
+</style>
+<section id="consult" class="light">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-t="kEye">Infrastructure consultancy</div>
+      <h2 data-t="kH">Advice for Sabah's roads, lighting and public infrastructure.</h2>
+      <p data-t="kP">Beyond monitoring, we help asset owners and contractors plan upgrades, find the faults that cost the most, and bring in the right local partners to fix them.</p>
+    </div>
+    <div class="grid3">
+      <div class="card"><div class="icon2" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3 data-t="k1h">Condition audits</h3><p data-t="k1p">We survey traffic signals, streetlights and roadside equipment, then give you a clear list of what works, what doesn't and what to fix first.</p></div>
+      <div class="card"><div class="icon2" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></div><h3 data-t="k2h">Smart city planning</h3><p data-t="k2p">Practical roadmaps for sensors, monitoring and data, sized to your budget and the equipment you already own.</p></div>
+      <div class="card"><div class="icon2" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3 data-t="k3h">Maintenance improvement</h3><p data-t="k3p">We review how faults are reported and repaired today, then set response targets you can measure.</p></div>
+      <div class="card"><div class="icon2" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3 data-t="k4h">Project coordination</h3><p data-t="k4p">We run pilots and rollouts from start to finish, working with licensed Sabahan contractors and suppliers.</p></div>
+      <div class="card"><div class="icon2" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3 data-t="k5h">Data and reporting</h3><p data-t="k5p">Monthly dashboards and reports that show uptime, repair times and where the maintenance budget is going.</p></div>
+      <div class="card"><div class="icon2" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h3 data-t="k6h">Trusted partners</h3><p data-t="k6p">Engineering design and sign-off are handled by our partners registered with the Board of Engineers Malaysia.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+@media (max-width:900px){.about{grid-template-columns:1fr;gap:32px}}
+.about h2{font-size:clamp(30px,4vw,46px);margin:12px 0 18px;letter-spacing:-.01em}
+.about p{color:var(--muted);font-size:18px;margin:0 0 16px}
+.reasons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:600px){.reasons{grid-template-columns:1fr}}
+.reasons .dark-card{padding:22px}
+.reasons .dark-card h3{font-size:19px;margin:0 0 6px}
+</style>
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <div class="eyebrow" data-t="aEye">About us</div>
+      <h2 data-t="aH">A Sabah company looking after Sabah's roads.</h2>
+      <p data-t="aP1">Sabah Signal is a Kota Kinabalu company built around one idea: the people who maintain Sabah's roads should know about a fault before the public does.</p>
+      <p data-t="aP2">We combine low cost monitoring with hands-on infrastructure consultancy. We work alongside licensed Sabahan contractors, suppliers and engineers, not against them, so every project stays local.</p>
+      <p data-t="aP3">Our aim is simple: safer junctions, brighter streets and maintenance budgets that go further.</p>
+    </div>
+    <div>
+      <div class="eyebrow" data-t="wEye">Why Sabah Signal</div>
+      <div class="reasons" style="margin-top:16px">
+        <div class="dark-card"><h3 data-t="w1h">Vendor neutral</h3><p data-t="w1p">We monitor equipment from any maker, so you are never locked in.</p></div>
+        <div class="dark-card"><h3 data-t="w2h">Monthly subscription</h3><p data-t="w2p">No large upfront purchase. Pay per site, per month.</p></div>
+        <div class="dark-card"><h3 data-t="w3h">Proof of repair</h3><p data-t="w3p">Clear records of when each fault started and when it was fixed.</p></div>
+        <div class="dark-card"><h3 data-t="w4h">Sabah first</h3><p data-t="w4p">A local team in Kota Kinabalu that knows the roads and the weather.</p></div>
+        <div class="dark-card"><h3 data-t="w5h">Monitoring and advice in one</h3><p data-t="w5p">The same team that watches your network helps you plan what to fix next.</p></div>
+        <div class="dark-card"><h3 data-t="w6h">Start small</h3><p data-t="w6p">Begin with a pilot on a few junctions and grow only when you see results.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div class="intro">
+      <div class="eyebrow" data-t="cEye">Contact us</div>
+      <h2 data-t="cH">Talk to us about a pilot or a consultancy project.</h2>
+      <p data-t="cP">Tell us which roads, junctions or streetlights you look after and what problems you see. We will come back with a practical next step.</p>
+      <div class="cinfo">
+        <div><b data-t="ciEmail">Email</b><a class="mail" href="mailto:traffic.sabah.project@gmail.com">traffic.sabah.project@gmail.com</a></div>
+        <div><b data-t="ciWhere">Where we are</b><span data-t="ciWhereV">Kota Kinabalu, Sabah, Malaysia</span></div>
+        <div><b data-t="ciArea">Areas we serve</b><span data-t="ciAreaV">Kota Kinabalu and the rest of Sabah</span></div>
+      </div>
+      <div class="direct">
+        <a class="btn btn-wa wa-link" href="#" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+          <span data-t="waBtn">WhatsApp us</span>
+        </a>
+      </div>
+    </div>
+    <form id="enquiry" novalidate>
+      <div class="f"><label for="f-name" data-t="fName">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="f-company" data-t="fCompany">Company</label><input id="f-company" name="company" autocomplete="organization"></div>
+      <div class="f"><label for="f-email" data-t="fEmail">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="f"><label for="f-phone"><span data-t="fPhone">Phone</span> <small data-t="opt">(optional)</small></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+      <div class="f full"><label for="f-type" data-t="fType">I am a</label>
+        <select id="f-type" name="type">
+          <option value="Maintenance contractor" data-t="o1h">Maintenance contractor</option>
+          <option value="Smart city integrator" data-t="o2h">Smart city integrator</option>
+          <option value="Private site" data-t="o3h">Private site</option>
+          <option value="Property manager" data-t="o4h">Property manager</option>
+          <option value="Consultancy project" data-t="oCons">Consultancy project</option>
+          <option value="Other" data-t="oOther">Other</option>
+        </select>
+      </div>
+      <div class="f full"><label for="f-msg" data-t="fMsg">How many junctions or streetlights, and where?</label><textarea id="f-msg" name="message" required></textarea></div>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="status" id="f-status" role="status" aria-live="polite"></p>
+      <button class="btn btn-primary" type="submit" id="f-send" data-t="fSend">Send enquiry</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:48px 0;color:var(--muted);font-size:15px}
+.foot{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.foot a{color:var(--text);overflow-wrap:anywhere;text-decoration:none}.foot a:hover{color:var(--amber)}
+.fcol{display:flex;flex-direction:column;gap:8px}.fcol b{color:var(--text);font-size:14px}
+.fbase{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.wa-float{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.35);z-index:20}
+.wa-float[hidden],.wa-link[hidden]{display:none}
+</style>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="logo" style="margin-bottom:10px"><span class="lamp" aria-hidden="true"><i style="background:#3a2020"></i><i style="background:var(--amber)"></i><i style="background:#1d3a2a"></i></span>Sabah Signal</div>
+      <span data-t="fTag">Signal monitoring and infrastructure consultancy</span><br>Kota Kinabalu, Sabah, Malaysia
+    </div>
+    <nav class="fcol" aria-label="Footer">
+      <b data-t="fCompany2">Company</b>
+      <a href="how-it-works.html" data-t="navHow">How it works</a>
+      <a href="#consult" data-t="navCons">Consultancy</a>
+      <a href="#about" data-t="navAbout">About us</a>
+    </nav>
+    <div class="fcol">
+      <b data-t="navContact">Contact</b>
+      <a href="mailto:traffic.sabah.project@gmail.com">traffic.sabah.project@gmail.com</a>
+      <a href="#contact" data-t="fEnq">Send an enquiry</a>
+    </div>
+  </div>
+  <div class="wrap fbase">© 2026 Sabah Signal. <span data-t="rights">All rights reserved.</span></div>
+</footer>
+
+<a class="wa-float wa-link" href="#" aria-label="Chat with us on WhatsApp" hidden>
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+{
+  // ===== SETTINGS: edit these two lines =====
+  const WHATSAPP = '';  // your WhatsApp number with country code, digits only, e.g. '60123456789'. Leave '' to hide the button.
+  const EMAIL = 'traffic.sabah.project@gmail.com';
+  // ==========================================
+
+  const BM = {
+    navHow:'Cara ia berfungsi', navMon:'Apa yang kami pantau', navWho:'Untuk siapa', cta:'Tempah projek rintis',
+    heroEye:'Pemantauan lampu isyarat dan lampu jalan · Kota Kinabalu',
+    heroH:'Tahu ia rosak <span>sebelum orang lain tahu.</span>',
+    heroP:'Kami memasang sensor kecil pada lampu isyarat dan lampu jalan sedia ada di jalan anda. Apabila lampu rosak atau persimpangan terputus bekalan elektrik, pasukan anda menerima amaran dengan lokasi tepat, dan setiap pembaikan direkodkan dengan bukti.',
+    seeHow:'Lihat cara ia berfungsi',
+    sLoop:'Gelung magnet (bawah jalan)', sSensor:'Sensor Sabah Signal', sField:'Medan magnet', vFocus:'Pandangan bawah tanah',
+    hudTitle:'Pengesan gelung · lorong hadapan', hLoop:'Gelung', hSpeed:'Kelajuan', hStatus:'Kenderaan', hWait:'Masa menunggu', hCount:'Kenderaan dikira', hSignal:'Isyarat', vHint:'Seret untuk pusing · + − untuk zum', sAlert:'Status dihantar kepada pasukan',
+    bStatus:'Status rangkaian', bLive:'Langsung', bJ04:'Persimpangan 04', bJ04s:'Lampu merah padam, arah utara', bFault:'Rosak · pasukan dimaklumkan',
+    bJ11:'Persimpangan 11', bJ11s:'Bekalan utama terputus, guna kuasa sandaran', bWatch:'Dipantau', bJ07:'Persimpangan 07', bJ07s:'Dibaiki, foto direkodkan', bFixed:'Dibaiki',
+    bSL:'Laluan lampu jalan B', bSLs:'Semua lampu menyala', bNormal:'Normal', bNote:'Ilustrasi sahaja. Lokasi contoh, bukan data sebenar.',
+    pEye:'Masalahnya', pH:'Kebanyakan kerosakan masih dikesan melalui aduan.',
+    pP:'Lampu isyarat yang mati atau jalan yang gelap selalunya disedari oleh pemandu dahulu. Ketika itu, ia sudah menjadi risiko keselamatan, punca kesesakan dan aduan kepada pihak berkuasa tempatan.',
+    p1h:'Dikesan lewat', p1p:'Kerosakan hanya diketahui selepas ada laporan, kadangkala beberapa hari kemudian.',
+    p2h:'Pasukan mencari tanpa arah', p2p:'Pasukan meronda untuk mencari kerosakan, bukannya terus ke lokasi.',
+    p3h:'Tiada bukti pembaikan', p3p:'Borang kerja bertulis menyukarkan untuk menunjukkan bila sesuatu kerosakan benar-benar dibaiki.',
+    hH:'Pasang. Kesan. Maklum. Buktikan.', hMore:'Lihat langkah demi langkah sepenuhnya', hP:'Tiada lampu isyarat baharu dan tiada penggantian pengawal. Kami menambah pemantauan pada peralatan sedia ada.',
+    h1h:'Pasang', h1p:'Unit sensor kompak dipasang di dalam kabinet isyarat atau litar lampu sedia ada. Serasi dengan pelbagai jenama pengawal.',
+    h2h:'Kesan', h2p:'Ia memeriksa lampu, bekalan elektrik dan status kabinet sepanjang masa, dan mengesan kerosakan sebaik sahaja ia berlaku.',
+    h3h:'Maklum', h3p:'Pasukan penyelenggaraan anda menerima jenis kerosakan dan lokasi tepat melalui telefon dan e-mel.',
+    h4h:'Buktikan', h4p:'Setiap pembaikan direkodkan bersama masa, dengan laporan bulanan tentang tempoh operasi dan masa tindak balas.',
+    mH:'Satu paparan untuk setiap lampu isyarat dan lampu jalan.', mP:'Mulakan dengan beberapa persimpangan dan kembangkan jalan demi jalan. Satu langganan bulanan merangkumi sensor, pemantauan dan laporan.',
+    m1h:'Persimpangan lampu isyarat', m1p:'Lampu rosak, fasa tersekat atau berkelip, dan kerosakan pengawal.',
+    m2h:'Lampu jalan', m2p:'Lampu padam dan litar rosak di sepanjang jalan.',
+    m3h:'Lintasan pejalan kaki', m3p:'Isyarat lintasan dan butang tekan yang tidak berfungsi.',
+    m4h:'Bekalan kuasa dan akses kabinet', m4p:'Bekalan elektrik utama terputus dan pintu kabinet yang dibiarkan terbuka.',
+    wEye:'Kenapa Sabah Signal', wH:'Dibina mengikut cara sebenar jalan raya di Sabah diselenggara.',
+    w1h:'Tidak terikat jenama', w1p:'Kami memantau peralatan daripada mana-mana pengeluar, jadi anda tidak terikat.',
+    w2h:'Langganan bulanan', w2p:'Tiada pembelian besar di awal. Bayar mengikut lokasi, setiap bulan.',
+    w3h:'Bukti pembaikan', w3p:'Rekod jelas bila setiap kerosakan bermula dan bila ia dibaiki.',
+    w4h:'Sabah didahulukan', w4p:'Pasukan tempatan di Kota Kinabalu yang memahami jalan raya dan cuaca di sini.',
+    oH:'Untuk mereka yang memastikan lampu terus menyala.',
+    o1h:'Kontraktor penyelenggaraan', o1p:'Kontraktor jalan dan elektrik berlesen yang mahukan tindak balas lebih pantas dan laporan lebih kemas.',
+    o2h:'Penyepadu bandar pintar', o2p:'Rakan kongsi yang menambah pemantauan kerosakan pada platform trafik atau bandar yang lebih luas.',
+    o3h:'Premis swasta', o3p:'Pusat beli-belah, taman perindustrian, kampus dan hospital yang mempunyai lampu isyarat dan lampu sendiri.',
+    o4h:'Pengurus hartanah', o4p:'Kawasan perumahan dan perbandaran yang bertanggungjawab atas jalan dalaman dan lampu jalan.',
+    oOther:'Lain-lain', oCons:'Projek konsultansi', navCons:'Konsultansi', navAbout:'Tentang kami', navContact:'Hubungi', fCompany2:'Syarikat', fEnq:'Hantar pertanyaan',
+    aEye:'Tentang kami', aH:'Syarikat Sabah yang menjaga jalan raya Sabah.',
+    aP1:'Sabah Signal ialah syarikat di Kota Kinabalu yang dibina atas satu idea: mereka yang menyelenggara jalan raya Sabah sepatutnya tahu tentang kerosakan sebelum orang ramai tahu.',
+    aP2:'Kami menggabungkan pemantauan kos rendah dengan konsultansi infrastruktur secara langsung. Kami bekerjasama dengan kontraktor, pembekal dan jurutera Sabah yang berlesen, bukan bersaing dengan mereka, supaya setiap projek kekal tempatan.',
+    aP3:'Matlamat kami mudah: persimpangan yang lebih selamat, jalan yang lebih terang dan bajet penyelenggaraan yang lebih berbaloi.',
+    w5h:'Pemantauan dan nasihat sekali gus', w5p:'Pasukan yang sama yang memantau rangkaian anda membantu merancang apa yang perlu dibaiki seterusnya.',
+    w6h:'Mula secara kecil', w6p:'Mulakan dengan projek rintis di beberapa persimpangan dan kembangkan hanya apabila anda nampak hasilnya.',
+    ciEmail:'E-mel', ciWhere:'Lokasi kami', ciWhereV:'Kota Kinabalu, Sabah, Malaysia', ciArea:'Kawasan perkhidmatan', ciAreaV:'Kota Kinabalu dan seluruh Sabah',
+    kEye:'Konsultansi infrastruktur', kH:'Nasihat untuk jalan raya, lampu dan infrastruktur awam Sabah.',
+    kP:'Selain pemantauan, kami membantu pemilik aset dan kontraktor merancang naik taraf, mengenal pasti kerosakan yang paling banyak menelan kos, dan membawa masuk rakan kongsi tempatan yang sesuai untuk membaikinya.',
+    k1h:'Audit keadaan', k1p:'Kami meninjau lampu isyarat, lampu jalan dan peralatan tepi jalan, kemudian memberikan senarai jelas tentang apa yang berfungsi, apa yang rosak dan apa yang perlu dibaiki dahulu.',
+    k2h:'Perancangan bandar pintar', k2p:'Pelan hala tuju praktikal untuk sensor, pemantauan dan data, mengikut bajet anda dan peralatan sedia ada.',
+    k3h:'Penambahbaikan penyelenggaraan', k3p:'Kami menilai cara kerosakan dilaporkan dan dibaiki hari ini, kemudian menetapkan sasaran tindak balas yang boleh diukur.',
+    k4h:'Penyelarasan projek', k4p:'Kami mengurus projek rintis dan pelaksanaan dari awal hingga akhir, bersama kontraktor dan pembekal Sabah yang berlesen.',
+    k5h:'Data dan laporan', k5p:'Papan pemuka dan laporan bulanan yang menunjukkan masa operasi, tempoh pembaikan dan ke mana bajet penyelenggaraan dibelanjakan.',
+    k6h:'Rakan kongsi dipercayai', k6p:'Reka bentuk dan pengesahan kejuruteraan dikendalikan oleh rakan kongsi kami yang berdaftar dengan Lembaga Jurutera Malaysia.',
+    cEye:'Hubungi kami', cH:'Bincang dengan kami tentang projek rintis atau projek konsultansi.',
+    cP:'Beritahu kami jalan, persimpangan atau lampu jalan yang anda jaga dan masalah yang anda hadapi. Kami akan kembali dengan langkah seterusnya yang praktikal.',
+    cDirect:'Atau hubungi kami terus', waBtn:'WhatsApp kami',
+    fName:'Nama', fCompany:'Syarikat', fEmail:'E-mel', fPhone:'Telefon', opt:'(pilihan)', fType:'Saya ialah',
+    fMsg:'Berapa banyak persimpangan atau lampu jalan, dan di mana?', fSend:'Hantar pertanyaan',
+    fTag:'Pemantauan isyarat dan konsultansi infrastruktur', rights:'Hak cipta terpelihara.'
+  };
+  const MSG = {
+    en:{sending:'Sending...', ok:'Thank you. We have received your enquiry and will be in touch.', missing:'Please fill in your name, a valid email and your message.', err:'Sorry, it could not be sent. Please email us at '+EMAIL+'.', wa:'Hi Sabah Signal, I would like to know more about your monitoring service.'},
+    bm:{sending:'Sedang dihantar...', ok:'Terima kasih. Kami telah menerima pertanyaan anda dan akan menghubungi anda.', missing:'Sila isi nama, e-mel yang sah dan mesej anda.', err:'Maaf, ia tidak dapat dihantar. Sila e-mel kami di '+EMAIL+'.', wa:'Hai Sabah Signal, saya ingin tahu lebih lanjut tentang perkhidmatan pemantauan anda.'}
+  };
+
+  const els = [...document.querySelectorAll('[data-t]')];
+  const EN = new Map(els.map(e => [e, e.hasAttribute('data-html') ? e.innerHTML : e.textContent]));
+  let lang = 'en';
+
+  function setWa(){
+    document.querySelectorAll('.wa-link').forEach(a => {
+      if (!WHATSAPP) { a.hidden = true; return; }
+      a.hidden = false;
+      a.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(MSG[lang].wa);
+      a.target = '_blank'; a.rel = 'noopener';
+    });
+  }
+
+  function setLang(l){
+    lang = l;
+    document.documentElement.lang = l === 'bm' ? 'ms' : 'en';
+    els.forEach(e => {
+      const v = l === 'bm' ? BM[e.dataset.t] : EN.get(e);
+      if (v == null) return;
+      if (e.hasAttribute('data-html')) e.innerHTML = v; else e.textContent = v;
+    });
+    document.getElementById('lang-en').setAttribute('aria-pressed', l === 'en');
+    document.getElementById('lang-bm').setAttribute('aria-pressed', l === 'bm');
+    setWa();
+    try { localStorage.setItem('ss-lang', l); } catch (e) {}
+  }
+
+  document.getElementById('lang-en').addEventListener('click', () => setLang('en'));
+  document.getElementById('lang-bm').addEventListener('click', () => setLang('bm'));
+  let saved = 'en';
+  try { saved = localStorage.getItem('ss-lang') || 'en'; } catch (e) {}
+  setLang(saved === 'bm' ? 'bm' : 'en');
+
+  const form = document.getElementById('enquiry');
+  const status = document.getElementById('f-status');
+  const send = document.getElementById('f-send');
+  form.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const d = Object.fromEntries(new FormData(form));
+    if (d._honey) return;
+    if (!d.name.trim() || !/^\S+@\S+\.\S+$/.test(d.email) || !d.message.trim()) {
+      status.className = 'status err'; status.textContent = MSG[lang].missing; return;
+    }
+    status.className = 'status'; status.textContent = MSG[lang].sending; send.disabled = true;
+    try {
+      const r = await fetch('https://formsubmit.co/ajax/' + EMAIL, {
+        method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body: JSON.stringify({ Name:d.name, Company:d.company, Email:d.email, Phone:d.phone, Type:d.type, Message:d.message, Language:lang.toUpperCase(), _subject:'Website enquiry from ' + d.name, _replyto:d.email, _template:'table' })
+      });
+      const j = await r.json();
+      if (!r.ok || String(j.success) !== 'true') throw new Error('fail');
+      status.className = 'status good'; status.textContent = MSG[lang].ok; form.reset();
+    } catch (e) {
+      status.className = 'status err'; status.textContent = MSG[lang].err;
+    }
+    send.disabled = false;
+  });
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+  const stage = document.getElementById('stage');
+  if (stage && window.THREE) { try { init(); } catch (e) { console.error(e); } }
+
+  function init() {
+    const T = THREE, BG = 0x0b1219;
+    let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    const renderer = new T.WebGLRenderer({ antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.setClearColor(BG);
+    stage.prepend(renderer.domElement);
+    const scene = new T.Scene();
+    scene.fog = new T.Fog(BG, 50, 175);
+    const cam = new T.PerspectiveCamera(36, 1, 0.1, 500);
+
+    const mat = (c, o) => new T.MeshBasicMaterial(Object.assign({ color: c }, o || {}));
+    const add = m => (scene.add(m), m);
+    function box(w, h, d, m, x, y, z) { const b = new T.Mesh(new T.BoxGeometry(w, h, d), m); b.position.set(x, y, z); return add(b); }
+    function edges(mesh, c, op) {
+      const l = new T.LineSegments(new T.EdgesGeometry(mesh.geometry), new T.LineBasicMaterial({ color: c, transparent: true, opacity: op == null ? 1 : op }));
+      mesh.add(l); return l;
+    }
+    function glowTex() {
+      const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+      const r = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+      r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(.3, 'rgba(255,255,255,.45)'); r.addColorStop(1, 'rgba(255,255,255,0)');
+      g.fillStyle = r; g.fillRect(0, 0, 64, 64); return new T.CanvasTexture(c);
+    }
+    const GLOW = glowTex();
+    function glow(c, s) {
+      const sp = new T.Sprite(new T.SpriteMaterial({ map: GLOW, color: c, blending: T.AdditiveBlending, depthWrite: false, transparent: true }));
+      sp.scale.set(s, s, 1); return sp;
+    }
+
+    // ground, grid, roads
+    const ground = add(new T.Mesh(new T.PlaneGeometry(500, 500), mat(0x0c1a20, { transparent: true, opacity: .5, depthWrite: false })));
+    ground.rotation.x = -Math.PI / 2; ground.renderOrder = 2;
+    const grid = add(new T.GridHelper(500, 250, 0x2fbf71, 0x2fbf71));
+    grid.material.transparent = true; grid.material.opacity = .4; grid.position.y = .01; grid.renderOrder = 3;
+    const roadM = mat(0x111a23, { transparent: true, opacity: .62, depthWrite: false });
+    [[500, 8], [8, 500]].forEach(([w, d]) => { const r = add(new T.Mesh(new T.PlaneGeometry(w, d), roadM)); r.rotation.x = -Math.PI / 2; r.position.y = .02; r.renderOrder = 4; });
+    const dashM = mat(0xf5a524);
+    for (let s = -120; s <= 120; s += 4) {
+      if (Math.abs(s) < 7) continue;
+      box(2, .02, .16, dashM, s, .03, 0); box(.16, .02, 2, dashM, 0, .03, s);
+    }
+    const edgeM = mat(0x2fbf71, { transparent: true, opacity: .9 });
+    [-4, 4].forEach(o => { box(500, .02, .1, edgeM, 0, .03, o); box(.1, .02, 500, edgeM, o, .03, 0); });
+    const white = mat(0xe9eef3);
+    box(.3, .02, 4, white, -5.4, .04, -2); box(.3, .02, 4, white, 5.4, .04, 2);
+    box(4, .02, .3, white, -2, .04, 5.4); box(4, .02, .3, white, 2, .04, -5.4);
+
+    // underground slab (x-ray)
+    const slab = box(34, 3, 34, mat(0x3a2a18, { transparent: true, opacity: .22, depthWrite: false }), 0, -1.52, 0);
+    slab.renderOrder = 1; edges(slab, 0x8a6a3a, .6);
+
+    // lanes: drive on the left
+    const LANES = [
+      { axis: 'x', sign: 1, off: -2, rot: 0, grp: 'EW' },
+      { axis: 'x', sign: -1, off: 2, rot: Math.PI, grp: 'EW' },
+      { axis: 'z', sign: -1, off: -2, rot: Math.PI / 2, grp: 'NS' },
+      { axis: 'z', sign: 1, off: 2, rot: -Math.PI / 2, grp: 'NS' }
+    ];
+    const P = (l, s, o) => l.axis === 'x' ? [l.sign * s, o == null ? l.off : o] : [o == null ? l.off : o, l.sign * s];
+
+    // cabinet + sensor + antenna
+    const CAB = [6.9, 6.9];
+    const cab = box(1.4, 2.2, 1, mat(0x1d2a37), CAB[0], 1.1, CAB[1]); edges(cab, 0x5b7590);
+    box(.95, .55, .05, mat(0xf5a524), CAB[0], 1.4, CAB[1] + .53);
+    const led = box(.14, .14, .05, mat(0x3dff8f), CAB[0] + .3, 1.4, CAB[1] + .57);
+    box(.06, 1.8, .06, mat(0xa3b1bf), CAB[0] + .5, 3.1, CAB[1]);
+    const ANT = new T.Vector3(CAB[0] + .5, 4.05, CAB[1]);
+    add(glow(0xffd166, .9)).position.copy(ANT);
+
+    // loops + conduits
+    const conduitM = mat(0x5d7a96);
+    function seg(a, b, m, t) {
+      const d = [b[0] - a[0], b[1] - a[1], b[2] - a[2]];
+      return box(Math.abs(d[0]) + t, Math.abs(d[1]) + t, Math.abs(d[2]) + t, m, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2);
+    }
+    LANES.forEach(l => {
+      const [cx, cz] = P(l, -8.6);
+      const along = l.axis === 'x', lx = along ? 3 : 2.4, lz = along ? 2.4 : 3, y = -.45, t = .14;
+      l.loopM = mat(0xc98a1e, { depthTest: false, transparent: true });
+      [1, .84, .68].forEach((k, n) => {
+        const ax = lx * k / 2, az = lz * k / 2, yy = y - n * .07;
+        [[[cx - ax, yy, cz - az], [cx + ax, yy, cz - az]], [[cx - ax, yy, cz + az], [cx + ax, yy, cz + az]],
+         [[cx - ax, yy, cz - az], [cx - ax, yy, cz + az]], [[cx + ax, yy, cz - az], [cx + ax, yy, cz + az]]]
+          .forEach(([a, b]) => { seg(a, b, l.loopM, .13).renderOrder = 20; });
+      });
+      l.sparks = [];
+      const per = [[cx - lx / 2, cz - lz / 2], [cx + lx / 2, cz - lz / 2], [cx + lx / 2, cz + lz / 2], [cx - lx / 2, cz + lz / 2]];
+      for (let e = 0; e < 4; e++) {
+        const [ax, az] = per[e], [bx, bz] = per[(e + 1) % 4], L = Math.hypot(bx - ax, bz - az), n = Math.max(3, Math.round(L / .45));
+        for (let i = 0; i < n; i++) {
+          const g = glow(0xf5a524, 1.1); g.material.depthTest = false; g.renderOrder = 21;
+          g.position.set(ax + (bx - ax) * i / n, y, az + (bz - az) * i / n); add(g); l.sparks.push(g);
+        }
+      }
+      const cutM = mat(0x04070a);
+      seg([cx - lx / 2, .035, cz - lz / 2], [cx + lx / 2, .035, cz - lz / 2], cutM, .07);
+      seg([cx - lx / 2, .035, cz + lz / 2], [cx + lx / 2, .035, cz + lz / 2], cutM, .07);
+      seg([cx - lx / 2, .035, cz - lz / 2], [cx - lx / 2, .035, cz + lz / 2], cutM, .07);
+      seg([cx + lx / 2, .035, cz - lz / 2], [cx + lx / 2, .035, cz + lz / 2], cutM, .07);
+      l.field = new T.Group(); l.field.position.set(cx, y, cz); if (!along) l.field.rotation.y = Math.PI / 2; add(l.field);
+      [-.7, 0, .7].forEach(o => [1, 1.35, 1.7].forEach((r, i) => {
+        const fm = new T.Mesh(new T.TorusGeometry(r, .035, 6, 48, Math.PI), new T.MeshBasicMaterial({ color: 0xf5a524, transparent: true, opacity: .3, depthWrite: false }));
+        fm.position.z = o; fm.userData.i = i + o; l.field.add(fm);
+      }));
+      l.count = 0;
+      l.loopGlow = add(glow(0xf5a524, 6)); l.loopGlow.material.depthTest = false; l.loopGlow.renderOrder = 19; l.loopGlow.position.set(cx, y, cz); l.loopGlow.material.opacity = .35;
+      l.loopPos = new T.Vector3(cx, y, cz);
+      const pts = [[cx, y, cz], [cx, -1.7, cz], [CAB[0], -1.7, cz], [CAB[0], -1.7, CAB[1]], [CAB[0], 0, CAB[1]]];
+      for (let i = 0; i < pts.length - 1; i++) seg(pts[i], pts[i + 1], conduitM, .16);
+      l.path = pts.map(p => new T.Vector3(p[0], p[1], p[2]));
+    });
+
+    // traffic lights
+    const LAMP = { r: [0xff4d4d, 0x3a1414], a: [0xffb020, 0x3a2a0a], g: [0x3dff8f, 0x0f2a1a] };
+    LANES.forEach(l => {
+      const [px, pz] = P(l, -6, l.off * 2.5);
+      const fx = l.axis === 'x' ? -l.sign : 0, fz = l.axis === 'z' ? -l.sign : 0;
+      box(.24, 5, .24, mat(0x2a3a4a), px, 2.5, pz);
+      const head = box(fx ? .45 : 1, 2.6, fx ? 1 : .45, mat(0x070b0f), px, 5.6, pz); edges(head, 0x3a4f63);
+      l.lamps = {};
+      [['r', 6.4], ['a', 5.6], ['g', 4.8]].forEach(([k, y]) => {
+        const m = mat(LAMP[k][1]);
+        const s = add(new T.Mesh(new T.SphereGeometry(.32, 16, 12), m));
+        s.position.set(px + fx * .2, y, pz + fz * .2);
+        const gl = add(glow(LAMP[k][0], 2.6)); gl.position.set(px + fx * .5, y, pz + fz * .5);
+        l.lamps[k] = { m, gl, k };
+      });
+    });
+
+    // streetlights
+    [[-16, -5.2], [-30, -5.2], [16, 5.2], [30, 5.2], [5.2, -16], [5.2, -30], [-5.2, 16], [-5.2, 30]].forEach(([x, z]) => {
+      box(.16, 4.5, .16, mat(0x2a3a4a), x, 2.25, z);
+      box(.7, .18, .35, mat(0xffd9a0), x, 4.5, z);
+      add(glow(0xffc46b, 3.2)).position.set(x, 4.4, z);
+    });
+
+    // buildings
+    function winTex(lit) {
+      const c = document.createElement('canvas'); c.width = 64; c.height = 64; const g = c.getContext('2d');
+      g.fillStyle = '#0f1a26'; g.fillRect(0, 0, 64, 64);
+      for (let y = 4; y < 64; y += 16) for (let x = 4; x < 64; x += 16) {
+        const r = rnd(); g.fillStyle = r < lit ? (r < lit * .3 ? '#5ad1e6' : '#f5a524') : '#1a2633'; g.fillRect(x, y, 8, 9);
+      }
+      const t = new T.CanvasTexture(c); t.wrapS = t.wrapT = T.RepeatWrapping; return t;
+    }
+    const texes = [winTex(.55), winTex(.35), winTex(.7)];
+    const roofM = mat(0x0c141c), blinkers = [];
+    for (let gx = -44; gx <= 44; gx += 8) for (let gz = -44; gz <= 44; gz += 8) {
+      if (Math.abs(gx) < 9 || Math.abs(gz) < 9) continue;
+      if (gx > 0 && gz > 0 && gx + gz < 60) continue;
+      if (rnd() < .6) continue;
+      const near = Math.max(Math.abs(gx), Math.abs(gz));
+      const h = 3 + rnd() * (near < 20 ? 8 : 18), w = 4.4 + rnd() * 1.6, d = 4.4 + rnd() * 1.6;
+      const t = texes[(rnd() * 3) | 0].clone(); t.needsUpdate = true; t.repeat.set(Math.max(1, Math.round(w / 2.5)), Math.max(1, Math.round(h / 2.5)));
+      const side = mat(0xffffff, { map: t });
+      const b = add(new T.Mesh(new T.BoxGeometry(w, h, d), [side, side, roofM, roofM, side, side]));
+      b.position.set(gx, h / 2, gz);
+      edges(b, rnd() < .5 ? 0xf5a524 : 0x2fbf71, .55);
+      if (h > 14) { const g = add(glow(0xff4d4d, 1.6)); g.position.set(gx, h + .4, gz); blinkers.push(g); }
+    }
+
+    // sun + stars
+    const sc = document.createElement('canvas'); sc.width = sc.height = 512; const sg = sc.getContext('2d');
+    const grd = sg.createLinearGradient(0, 0, 0, 512); grd.addColorStop(0, '#ffd166'); grd.addColorStop(.55, '#f5a524'); grd.addColorStop(1, '#ef5b5b');
+    sg.fillStyle = grd; sg.beginPath(); sg.arc(256, 256, 250, 0, Math.PI * 2); sg.fill();
+    sg.globalCompositeOperation = 'destination-out';
+    for (let i = 0; i < 9; i++) { const y = 280 + i * 26; sg.fillRect(0, y, 512, 4 + i * 1.6); }
+    const sun = add(new T.Mesh(new T.PlaneGeometry(70, 70), new T.MeshBasicMaterial({ map: new T.CanvasTexture(sc), transparent: true, fog: false, depthWrite: false })));
+    sun.position.set(-110, 12, -140);
+    const sv = []; for (let i = 0; i < 500; i++) { const a = rnd() * Math.PI * 2, r = 200 + rnd() * 60; sv.push(Math.cos(a) * r, 25 + rnd() * 120, Math.sin(a) * r); }
+    const sgeo = new T.BufferGeometry(); sgeo.setAttribute('position', new T.Float32BufferAttribute(sv, 3));
+    add(new T.Points(sgeo, new T.PointsMaterial({ color: 0xbfd3e6, size: .9, fog: false, transparent: true, opacity: .7 })));
+
+    // cars
+    const COLORS = [0xef5b5b, 0x2ec4b6, 0xf5a524, 0xe9eef3, 0x5ad1e6, 0xff7a59];
+    function carMesh(c) {
+      const g = new T.Group();
+      const body = new T.Mesh(new T.BoxGeometry(3, .7, 1.5), mat(c)); body.position.y = .6; g.add(body); edges(body, 0xffffff, .35);
+      const cabin = new T.Mesh(new T.BoxGeometry(1.6, .6, 1.3), mat(0x0d151e)); cabin.position.set(-.2, 1.25, 0); g.add(cabin); edges(cabin, c, .9);
+      const wm = mat(0x05080b);
+      [[-1, .75], [1, .75], [-1, -.75], [1, -.75]].forEach(([x, z]) => { const w = new T.Mesh(new T.CylinderGeometry(.34, .34, .3, 14), wm); w.rotation.x = Math.PI / 2; w.position.set(x, .34, z); g.add(w); });
+      [-.5, .5].forEach(z => {
+        const h = new T.Mesh(new T.BoxGeometry(.06, .18, .3), mat(0xfff3c4)); h.position.set(1.51, .7, z); g.add(h);
+        const tl = new T.Mesh(new T.BoxGeometry(.06, .16, .34), mat(0xff2a2a)); tl.position.set(-1.51, .7, z); g.add(tl);
+        const hg = glow(0xfff0b0, 1.4); hg.position.set(1.8, .7, z); g.add(hg);
+        const tg = glow(0xff3030, .9); tg.position.set(-1.7, .7, z); g.add(tg);
+      });
+      return g;
+    }
+    const cars = [];
+    LANES.forEach((l, li) => {
+      l.cars = [];
+      for (let i = 0; i < 3; i++) {
+        const m = add(carMesh(COLORS[(li * 3 + i) % COLORS.length])); m.rotation.y = l.rot;
+        const c = { l, m, s: -14 - i * 16 - li * 5, v: 8 }; l.cars.push(c); cars.push(c);
+      }
+    });
+
+    // pulses + waves
+    const pulses = [], waves = [];
+    const pulseGeo = new T.SphereGeometry(.28, 10, 8), pulseM = mat(0xffd166);
+    function spawnPulse(l) {
+      const m = add(new T.Mesh(pulseGeo, pulseM)); const g = glow(0xffd166, 1.6); m.add(g);
+      pulses.push({ l, m, d: 0 });
+    }
+    const waveGeo = new T.TorusGeometry(.5, .05, 6, 40);
+    function spawnWave() {
+      const m = add(new T.Mesh(waveGeo, new T.MeshBasicMaterial({ color: 0xffd166, transparent: true, depthWrite: false })));
+      m.rotation.x = Math.PI / 2; m.position.copy(ANT); waves.push({ m, a: 0 }); lastAlert = clock;
+    }
+
+    // signal timing
+    const CYC = 16;
+    function state(grp, t) {
+      const c = t % CYC;
+      if (grp === 'EW') return c < 5.5 ? 'g' : c < 7.5 ? 'a' : 'r';
+      return c < 8 ? 'r' : c < 13.5 ? 'g' : c < 15.5 ? 'a' : 'r';
+    }
+
+    let clock = 0, lastAlert = -99;
+    const STOP = -5.6, VMAX = 9;
+    function step(dt) {
+      clock += dt;
+      LANES.forEach(l => {
+        const st = state(l.grp, clock);
+        ['r', 'a', 'g'].forEach(k => { const on = st === k; l.lamps[k].m.color.setHex(LAMP[k][on ? 0 : 1]); l.lamps[k].gl.visible = on; });
+        l.cars.sort((a, b) => b.s - a.s);
+        l.cars.forEach((c, i) => {
+          const front = c.s + 1.5; let want = VMAX;
+          if (st !== 'g' && front < STOP + .3) {
+            const dist = STOP - front;
+            if (!(st === 'a' && dist < 2.5 && c.v > 5)) want = Math.min(want, Math.max(0, dist * 1.6));
+          }
+          if (i > 0) { const gap = l.cars[i - 1].s - c.s - 4.2; want = Math.min(want, Math.max(0, gap * 1.6)); }
+          const dv = want - c.v, v0 = c.v; c.v += Math.max(-24 * dt, Math.min(5 * dt, dv)); if (c.v < 0) c.v = 0; c.acc = dt ? (c.v - v0) / dt : 0;
+          if (c.v < .2 && front < STOP + .5 && front > STOP - 30) c.wait = (c.wait || 0) + dt; else if (c.v > 1) c.wait = 0;
+          c.s += c.v * dt;
+          if (c.s > 75) { const minS = Math.min(...l.cars.map(o => o.s)); c.s = Math.min(-75, minS - 10); c.v = VMAX; }
+          const [x, z] = P(l, c.s); c.m.position.set(x, 0, z);
+        });
+        const on = l.cars.some(c => c.s > -11 && c.s < -6.2);
+        if (on && !l.on) { spawnPulse(l); l.next = clock + 1.6; }
+        if (on && clock > l.next) { spawnPulse(l); l.next = clock + 1.6; }
+        if (!on && l.on) l.count++;
+        l.on = on;
+        l.field.children.forEach(f => { f.material.color.setHex(on ? 0xffd166 : 0xf5a524); f.material.opacity = (on ? .8 : .2) + Math.sin(clock * 3 + f.userData.i) * .1; });
+        l.field.scale.y += ((on ? .55 : 1) - l.field.scale.y) * Math.min(1, dt * 5);
+        const lc = on ? 0xffd166 : 0xf5a524;
+        l.loopM.color.setHex(on ? 0xfff0c2 : 0xc98a1e);
+        l.loopGlow.material.color.setHex(lc);
+        l.loopGlow.material.opacity += ((on ? .7 : .18 + Math.sin(clock * 2) * .05) - l.loopGlow.material.opacity) * Math.min(1, dt * 6);
+        const gs = on ? 6 : 5; l.loopGlow.scale.set(gs, gs, 1);
+        l.sparks.forEach((g, i) => { g.material.color.setHex(lc); g.material.opacity = (on ? .9 : .22) + Math.sin(clock * (on ? 10 : 4) - i * .7) * (on ? .1 : .15); const k = on ? 1.25 : 1; g.scale.set(k, k, 1); });
+      });
+      for (let i = pulses.length - 1; i >= 0; i--) {
+        const p = pulses[i]; p.d += dt * 9; let d = p.d, pts = p.l.path, done = true;
+        for (let j = 0; j < pts.length - 1; j++) {
+          const L = pts[j].distanceTo(pts[j + 1]);
+          if (d <= L) { p.m.position.lerpVectors(pts[j], pts[j + 1], d / L); done = false; break; }
+          d -= L;
+        }
+        if (done) { scene.remove(p.m); pulses.splice(i, 1); if (clock - lastAlert > .9) spawnWave(); }
+      }
+      for (let i = waves.length - 1; i >= 0; i--) {
+        const w = waves[i]; w.a += dt; const s = 1 + w.a * 3.2;
+        w.m.scale.set(s, s, s); w.m.position.y = ANT.y + w.a * 1.6; w.m.material.opacity = Math.max(0, 1 - w.a / 1.6);
+        if (w.a > 1.6) { scene.remove(w.m); w.m.material.dispose(); waves.splice(i, 1); }
+      }
+      led.material.color.setHex(clock - lastAlert < .4 ? 0xffffff : (Math.floor(clock * 1.5) % 2 ? 0x3dff8f : 0x0f2a1a));
+      blinkers.forEach((b, i) => { b.visible = Math.floor(clock * 1.2 + i * .37) % 2 === 0; });
+    }
+
+    // camera + labels
+    let W = 1, H = 1, wide = true;
+    const tags = { loop: document.getElementById('tag-loop'), field: document.getElementById('tag-field'), sensor: document.getElementById('tag-sensor'), alert: document.getElementById('tag-alert'), speed: document.getElementById('tag-speed') };
+    const anchors = { loop: LANES[3].loopPos.clone().add(new T.Vector3(1.6, -.3, 0)), field: LANES[3].loopPos.clone().add(new T.Vector3(0, 2.1, 0)), speed: new T.Vector3(), sensor: new T.Vector3(CAB[0], 2.4, CAB[1] + .5), alert: ANT.clone().add(new T.Vector3(0, 1.6, 0)) };
+    const view = { yaw: .72, pitch: .45, R: 39, yawT: .72, pitchT: .45, RT: 39, tx: 0, tz: 0, txT: 0, tzT: 0, touched: false };
+    const clampV = () => { view.pitchT = Math.max(-.3, Math.min(1.25, view.pitchT)); view.RT = Math.max(9, Math.min(75, view.RT)); };
+    function ease(dt) {
+      const k = dt ? Math.min(1, dt * 7) : 1;
+      view.yaw += (view.yawT - view.yaw) * k; view.pitch += (view.pitchT - view.pitch) * k; view.R += (view.RT - view.R) * k; view.tx += (view.txT - view.tx) * k; view.tz += (view.tzT - view.tz) * k;
+    }
+    function placeCam(t) {
+      const a = view.yaw + (view.touched ? 0 : Math.sin(t * .07) * .16), R = view.R, p = view.pitch;
+      cam.position.set(view.tx + Math.cos(a) * R * Math.cos(p), R * Math.sin(p), view.tz + Math.sin(a) * R * Math.cos(p));
+      cam.lookAt(view.tx, 0, view.tz);
+      sun.lookAt(cam.position);
+    }
+    function nudge(fn) { fn(); clampV(); view.touched = true; if (!running) { ease(0); draw(); } }
+    const cv = renderer.domElement, ptrs = new Map(); let pinch = 0;
+    cv.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') e.preventDefault(); ptrs.set(e.pointerId, [e.clientX, e.clientY]); try { cv.setPointerCapture(e.pointerId); } catch (_) {} cv.classList.add('grabbing'); });
+    cv.addEventListener('pointermove', e => {
+      if (!ptrs.has(e.pointerId)) return;
+      const [px, py] = ptrs.get(e.pointerId); ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+      if (ptrs.size === 1) nudge(() => { view.yawT += (e.clientX - px) * .006; view.pitchT += (e.clientY - py) * .004; });
+      else if (ptrs.size === 2) {
+        const [a, b] = [...ptrs.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+        if (pinch) nudge(() => { view.RT *= pinch / d; });
+        pinch = d;
+      }
+    });
+    const up = e => { ptrs.delete(e.pointerId); if (ptrs.size < 2) pinch = 0; if (!ptrs.size) cv.classList.remove('grabbing'); };
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach(n => cv.addEventListener(n, up));
+    cv.addEventListener('wheel', e => { if (!e.ctrlKey && !e.metaKey && !e.altKey) return; e.preventDefault(); nudge(() => { view.RT *= Math.exp(e.deltaY * .01); }); }, { passive: false });
+    const btn = (id, fn) => { const b = document.getElementById(id); if (b) b.addEventListener('click', () => nudge(fn)); };
+    btn('v-left', () => { view.yawT += .35; });
+    btn('v-right', () => { view.yawT -= .35; });
+    btn('v-in', () => { view.RT *= .8; });
+    btn('v-out', () => { view.RT *= 1.25; });
+    btn('v-reset', () => { const d = defaults(); Object.assign(view, { yawT: .72, pitchT: d.p, RT: d.R, txT: 0, tzT: 0 }); });
+    btn('v-focus', () => { const L = LANES[3].loopPos; Object.assign(view, { yawT: .28, pitchT: -.16, RT: wide ? 15 : 17, txT: L.x, tzT: L.z - 1.5 }); });
+    function defaults() { return wide ? { R: 38.9, p: .452 } : { R: 45.2, p: .483 }; }
+    const v = new T.Vector3();
+    function labels() {
+      for (const k in tags) {
+        v.copy(anchors[k]).project(cam);
+        const x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * H, ok = v.z < 1 && x > 20 && x < W - 20 && y > 20 && y < H;
+        tags[k].style.transform = `translate(${x}px,${y - 8}px) translate(-50%,-100%)`;
+        tags[k].classList.toggle('on', ok && (k !== 'alert' || clock - lastAlert < 2.2) && (k !== 'speed' || !!lead));
+      }
+    }
+    const TX = {
+      en: { clear: 'Clear', det: 'Car detected', app: 'Approaching', slow: 'Slowing down', stop: 'Stopped', go: 'Moving off', r: 'Red', a: 'Amber', g: 'Green' },
+      ms: { clear: 'Tiada kenderaan', det: 'Kenderaan dikesan', app: 'Menghampiri', slow: 'Memperlahankan', stop: 'Berhenti', go: 'Mula bergerak', r: 'Merah', a: 'Kuning', g: 'Hijau' }
+    };
+    const hud = { loop: document.getElementById('h-loop'), speed: document.getElementById('h-speed'), status: document.getElementById('h-status'), wait: document.getElementById('h-wait'), count: document.getElementById('h-count'), signal: document.getElementById('h-signal') };
+    let lead = null;
+    function hudUpdate() {
+      const l = LANES[3], tx = TX[document.documentElement.lang === 'ms' ? 'ms' : 'en'];
+      lead = null; l.cars.forEach(c => { if (c.s + 1.5 < STOP + .5 && c.s > -34 && (!lead || c.s > lead.s)) lead = c; });
+      const kmh = lead ? Math.round(lead.v * 50 / VMAX) : null;
+      let st = '-';
+      if (lead) st = lead.v < .2 ? tx.stop : lead.acc < -.5 ? tx.slow : lead.acc > .5 && lead.v < VMAX * .95 ? tx.go : tx.app;
+      hud.loop.textContent = l.on ? tx.det : tx.clear; hud.loop.className = l.on ? 'hot' : '';
+      hud.speed.textContent = kmh == null ? '-' : kmh + ' km/h';
+      hud.status.textContent = st;
+      hud.wait.textContent = lead && lead.wait > .1 ? lead.wait.toFixed(1) + ' s' : '-';
+      hud.count.textContent = l.count;
+      const sig = state(l.grp, clock); hud.signal.textContent = tx[sig]; hud.signal.className = 'sig-' + sig;
+      if (lead) { const [x, z] = P(l, lead.s); anchors.speed.set(x, 2.3, z); tags.speed.textContent = kmh + ' km/h · ' + st; }
+    }
+    function resize() {
+      W = stage.clientWidth || 1; H = stage.clientHeight || 1; wide = W > 900;
+      renderer.setSize(W, H, false);
+      cam.aspect = W / H; cam.fov = wide ? 36 : 46;
+      if (!view.touched) { const d = defaults(); view.R = view.RT = d.R; view.pitch = view.pitchT = d.p; }
+      if (wide) cam.setViewOffset(W, H, -W * .27, H * .04, W, H); else cam.clearViewOffset();
+      cam.updateProjectionMatrix();
+      if (!running) draw();
+    }
+    function draw() { placeCam(clock); hudUpdate(); renderer.render(scene, cam); labels(); }
+
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let running = false, visible = true, last = 0, raf = 0;
+    function loop(t) {
+      raf = requestAnimationFrame(loop);
+      const dt = Math.min(.05, (t - last) / 1000 || 0); last = t;
+      step(dt); ease(dt); draw();
+    }
+    function update() {
+      const go = visible && !document.hidden && !reduce.matches;
+      if (go && !running) { running = true; last = performance.now(); raf = requestAnimationFrame(loop); }
+      if (!go && running) { running = false; cancelAnimationFrame(raf); }
+      if (!go) draw();
+    }
+    for (let i = 0; i < 150; i++) step(1 / 30);
+    new ResizeObserver(resize).observe(stage);
+    new IntersectionObserver(e => { visible = e[0].isIntersecting; update(); }).observe(stage);
+    document.addEventListener('visibilitychange', update);
+    if (reduce.addEventListener) reduce.addEventListener('change', update);
+    resize(); update();
+  }
+}
+</script>
+
+</body>
+</html>
